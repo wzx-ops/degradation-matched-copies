@@ -1,0 +1,23 @@
+{
+  "tag": "e15_s42",
+  "condition": "c030",
+  "weights": "/workspace/runs/e15/gc10_s42/weights/best.pt",
+  "imgsz": 1280,
+  "n_test": 230,
+  "n_pred": 334,
+  "eval": "TTA, conf 0.15, iou 0.5",
+  "map50": 0.3302,
+  "map50_95": 0.1482,
+  "per_class_ap50": {
+    "punching": 0.9521,
+    "welding_line": 0.3515,
+    "crescent_gap": 0.611,
+    "water_spot": 0.447,
+    "oil_spot": 0.2682,
+    "silk_spot": 0.0053,
+    "inclusion": 0.005,
+    "rolled_pit": 0.0,
+    "crease": 0.1033,
+    "waist_folding": 0.5584
+  }
+}

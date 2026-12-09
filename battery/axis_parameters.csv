@@ -1,0 +1,32 @@
+axis,dose,nominal_value,condition,operator
+clean,0,-,clean,no degradation; re-encoded at q95
+contrast,1,0.9,ct09,Weber contrast of the box scaled by s; 8-px cosine taper at the box boundary
+contrast,2,0.7,ct07,Weber contrast of the box scaled by s; 8-px cosine taper at the box boundary
+contrast,3,0.5,ct05,Weber contrast of the box scaled by s; 8-px cosine taper at the box boundary
+contrast,4,0.3,ct03,Weber contrast of the box scaled by s; 8-px cosine taper at the box boundary
+contrast,5,0.15,ct015,Weber contrast of the box scaled by s; 8-px cosine taper at the box boundary
+blur,1,1.0,bl1,"Gaussian blur, sigma in pixels"
+blur,2,2.0,bl2,"Gaussian blur, sigma in pixels"
+blur,3,3.0,bl3,"Gaussian blur, sigma in pixels"
+blur,4,5.0,bl5,"Gaussian blur, sigma in pixels"
+blur,5,8.0,bl8,"Gaussian blur, sigma in pixels"
+noise,1,4.0,nz4,"additive Gaussian noise, std in 8-bit levels; fixed per-image seed"
+noise,2,8.0,nz8,"additive Gaussian noise, std in 8-bit levels; fixed per-image seed"
+noise,3,16.0,nz16,"additive Gaussian noise, std in 8-bit levels; fixed per-image seed"
+noise,4,32.0,nz32,"additive Gaussian noise, std in 8-bit levels; fixed per-image seed"
+noise,5,64.0,nz64,"additive Gaussian noise, std in 8-bit levels; fixed per-image seed"
+jpeg,1,70,jp70,JPEG re-encode quality (every condition incl. clean is saved at q95 unless it is the jpeg axis)
+jpeg,2,50,jp50,JPEG re-encode quality (every condition incl. clean is saved at q95 unless it is the jpeg axis)
+jpeg,3,30,jp30,JPEG re-encode quality (every condition incl. clean is saved at q95 unless it is the jpeg axis)
+jpeg,4,20,jp20,JPEG re-encode quality (every condition incl. clean is saved at q95 unless it is the jpeg axis)
+jpeg,5,10,jp10,JPEG re-encode quality (every condition incl. clean is saved at q95 unless it is the jpeg axis)
+gamma,1,0.5,gm05,gamma / exposure
+gamma,2,0.7,gm07,gamma / exposure
+gamma,3,1.4,gm14,gamma / exposure
+gamma,4,2.0,gm2,gamma / exposure
+gamma,5,3.0,gm3,gamma / exposure
+downscale,1,0.5,ds05,"downsample then upsample back to original resolution, ratio"
+downscale,2,0.35,ds035,"downsample then upsample back to original resolution, ratio"
+downscale,3,0.25,ds025,"downsample then upsample back to original resolution, ratio"
+downscale,4,0.18,ds018,"downsample then upsample back to original resolution, ratio"
+downscale,5,0.12,ds012,"downsample then upsample back to original resolution, ratio"

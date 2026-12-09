@@ -1,0 +1,23 @@
+{
+  "tag": "e17_lowc_s1",
+  "condition": "c050",
+  "weights": "/workspace/runs/e17/e17_lowc_s1/weights/best.pt",
+  "imgsz": 1280,
+  "n_test": 230,
+  "n_pred": 455,
+  "eval": "TTA, conf 0.15, iou 0.5",
+  "map50": 0.8275,
+  "map50_95": 0.7094,
+  "per_class_ap50": {
+    "punching": 0.995,
+    "welding_line": 0.9606,
+    "crescent_gap": 0.995,
+    "water_spot": 0.9176,
+    "oil_spot": 0.9454,
+    "silk_spot": 0.9826,
+    "inclusion": 0.8038,
+    "rolled_pit": 0.0,
+    "crease": 0.6805,
+    "waist_folding": 0.995
+  }
+}

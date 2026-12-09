@@ -1,0 +1,503 @@
+{
+ "tag": "e45_h2_s1",
+ "dataset": "gc10",
+ "conditions": {
+  "bl1": {
+   "map50": 0.5391,
+   "map50_95": 0.2835,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.4298,
+    "crescent_gap": 0.9493,
+    "water_spot": 0.7558,
+    "oil_spot": 0.4938,
+    "silk_spot": 0.6021,
+    "inclusion": 0.3042,
+    "rolled_pit": 0.0,
+    "crease": 0.0517,
+    "waist_folding": 0.8496
+   }
+  },
+  "bl2": {
+   "map50": 0.5411,
+   "map50_95": 0.2743,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.4705,
+    "crescent_gap": 0.9606,
+    "water_spot": 0.7867,
+    "oil_spot": 0.4827,
+    "silk_spot": 0.5079,
+    "inclusion": 0.2164,
+    "rolled_pit": 0.0,
+    "crease": 0.206,
+    "waist_folding": 0.855
+   }
+  },
+  "bl3": {
+   "map50": 0.5331,
+   "map50_95": 0.2723,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.5523,
+    "crescent_gap": 0.9593,
+    "water_spot": 0.7874,
+    "oil_spot": 0.4633,
+    "silk_spot": 0.4559,
+    "inclusion": 0.1999,
+    "rolled_pit": 0.0,
+    "crease": 0.2728,
+    "waist_folding": 0.715
+   }
+  },
+  "bl5": {
+   "map50": 0.512,
+   "map50_95": 0.2574,
+   "per_class_ap50": {
+    "punching": 0.924,
+    "welding_line": 0.5742,
+    "crescent_gap": 0.9626,
+    "water_spot": 0.7494,
+    "oil_spot": 0.4419,
+    "silk_spot": 0.4168,
+    "inclusion": 0.1378,
+    "rolled_pit": 0.0,
+    "crease": 0.2688,
+    "waist_folding": 0.645
+   }
+  },
+  "bl8": {
+   "map50": 0.3376,
+   "map50_95": 0.1695,
+   "per_class_ap50": {
+    "punching": 0.0883,
+    "welding_line": 0.4023,
+    "crescent_gap": 0.9504,
+    "water_spot": 0.7188,
+    "oil_spot": 0.458,
+    "silk_spot": 0.354,
+    "inclusion": 0.0397,
+    "rolled_pit": 0.0,
+    "crease": 0.0094,
+    "waist_folding": 0.355
+   }
+  },
+  "clean": {
+   "map50": 0.5793,
+   "map50_95": 0.2924,
+   "per_class_ap50": {
+    "punching": 0.9741,
+    "welding_line": 0.6112,
+    "crescent_gap": 0.9524,
+    "water_spot": 0.7868,
+    "oil_spot": 0.49,
+    "silk_spot": 0.5988,
+    "inclusion": 0.3411,
+    "rolled_pit": 0.0,
+    "crease": 0.2033,
+    "waist_folding": 0.835
+   }
+  },
+  "ct015": {
+   "map50": 0.7015,
+   "map50_95": 0.5844,
+   "per_class_ap50": {
+    "punching": 0.905,
+    "welding_line": 0.8136,
+    "crescent_gap": 0.9865,
+    "water_spot": 0.667,
+    "oil_spot": 0.7758,
+    "silk_spot": 0.9238,
+    "inclusion": 0.5927,
+    "rolled_pit": 0.3244,
+    "crease": 0.2583,
+    "waist_folding": 0.7675
+   }
+  },
+  "ct03": {
+   "map50": 0.8368,
+   "map50_95": 0.7008,
+   "per_class_ap50": {
+    "punching": 0.9245,
+    "welding_line": 0.815,
+    "crescent_gap": 0.9939,
+    "water_spot": 0.8881,
+    "oil_spot": 0.8621,
+    "silk_spot": 0.9858,
+    "inclusion": 0.6384,
+    "rolled_pit": 0.995,
+    "crease": 0.275,
+    "waist_folding": 0.9903
+   }
+  },
+  "ct05": {
+   "map50": 0.7981,
+   "map50_95": 0.6469,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.7698,
+    "crescent_gap": 0.9939,
+    "water_spot": 0.845,
+    "oil_spot": 0.8728,
+    "silk_spot": 0.9902,
+    "inclusion": 0.6839,
+    "rolled_pit": 0.495,
+    "crease": 0.4101,
+    "waist_folding": 0.995
+   }
+  },
+  "ct07": {
+   "map50": 0.6448,
+   "map50_95": 0.4078,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.714,
+    "crescent_gap": 0.9886,
+    "water_spot": 0.8267,
+    "oil_spot": 0.6332,
+    "silk_spot": 0.7314,
+    "inclusion": 0.4785,
+    "rolled_pit": 0.0,
+    "crease": 0.215,
+    "waist_folding": 0.9056
+   }
+  },
+  "ct09": {
+   "map50": 0.5724,
+   "map50_95": 0.2877,
+   "per_class_ap50": {
+    "punching": 0.9741,
+    "welding_line": 0.6172,
+    "crescent_gap": 0.9709,
+    "water_spot": 0.7922,
+    "oil_spot": 0.5178,
+    "silk_spot": 0.5461,
+    "inclusion": 0.342,
+    "rolled_pit": 0.0,
+    "crease": 0.1283,
+    "waist_folding": 0.8352
+   }
+  },
+  "ds012": {
+   "map50": 0.5042,
+   "map50_95": 0.2461,
+   "per_class_ap50": {
+    "punching": 0.8536,
+    "welding_line": 0.5747,
+    "crescent_gap": 0.9609,
+    "water_spot": 0.7928,
+    "oil_spot": 0.4503,
+    "silk_spot": 0.4341,
+    "inclusion": 0.1241,
+    "rolled_pit": 0.0,
+    "crease": 0.206,
+    "waist_folding": 0.645
+   }
+  },
+  "ds018": {
+   "map50": 0.5105,
+   "map50_95": 0.2631,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.603,
+    "crescent_gap": 0.9601,
+    "water_spot": 0.7818,
+    "oil_spot": 0.4481,
+    "silk_spot": 0.477,
+    "inclusion": 0.1764,
+    "rolled_pit": 0.0,
+    "crease": 0.0881,
+    "waist_folding": 0.645
+   }
+  },
+  "ds025": {
+   "map50": 0.5384,
+   "map50_95": 0.2746,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.4064,
+    "crescent_gap": 0.9542,
+    "water_spot": 0.7964,
+    "oil_spot": 0.4678,
+    "silk_spot": 0.5029,
+    "inclusion": 0.2266,
+    "rolled_pit": 0.0,
+    "crease": 0.3201,
+    "waist_folding": 0.785
+   }
+  },
+  "ds035": {
+   "map50": 0.532,
+   "map50_95": 0.2746,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.4418,
+    "crescent_gap": 0.9606,
+    "water_spot": 0.7867,
+    "oil_spot": 0.49,
+    "silk_spot": 0.5632,
+    "inclusion": 0.219,
+    "rolled_pit": 0.0,
+    "crease": 0.0783,
+    "waist_folding": 0.855
+   }
+  },
+  "ds05": {
+   "map50": 0.543,
+   "map50_95": 0.284,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.4477,
+    "crescent_gap": 0.9606,
+    "water_spot": 0.7683,
+    "oil_spot": 0.5065,
+    "silk_spot": 0.5956,
+    "inclusion": 0.2826,
+    "rolled_pit": 0.0,
+    "crease": 0.0881,
+    "waist_folding": 0.855
+   }
+  },
+  "gm05": {
+   "map50": 0.4647,
+   "map50_95": 0.2236,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.5231,
+    "crescent_gap": 0.9477,
+    "water_spot": 0.6359,
+    "oil_spot": 0.4854,
+    "silk_spot": 0.4142,
+    "inclusion": 0.2029,
+    "rolled_pit": 0.0,
+    "crease": 0.1626,
+    "waist_folding": 0.32
+   }
+  },
+  "gm07": {
+   "map50": 0.5518,
+   "map50_95": 0.271,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.5321,
+    "crescent_gap": 0.9529,
+    "water_spot": 0.7859,
+    "oil_spot": 0.5199,
+    "silk_spot": 0.5301,
+    "inclusion": 0.2346,
+    "rolled_pit": 0.0,
+    "crease": 0.246,
+    "waist_folding": 0.7615
+   }
+  },
+  "gm14": {
+   "map50": 0.5608,
+   "map50_95": 0.2859,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.6045,
+    "crescent_gap": 0.9562,
+    "water_spot": 0.7561,
+    "oil_spot": 0.5391,
+    "silk_spot": 0.5221,
+    "inclusion": 0.3916,
+    "rolled_pit": 0.0,
+    "crease": 0.1283,
+    "waist_folding": 0.785
+   }
+  },
+  "gm2": {
+   "map50": 0.4589,
+   "map50_95": 0.2308,
+   "per_class_ap50": {
+    "punching": 0.9037,
+    "welding_line": 0.6198,
+    "crescent_gap": 0.9118,
+    "water_spot": 0.6585,
+    "oil_spot": 0.4757,
+    "silk_spot": 0.411,
+    "inclusion": 0.2397,
+    "rolled_pit": 0.0,
+    "crease": 0.025,
+    "waist_folding": 0.3433
+   }
+  },
+  "gm3": {
+   "map50": 0.2463,
+   "map50_95": 0.1192,
+   "per_class_ap50": {
+    "punching": 0.525,
+    "welding_line": 0.4265,
+    "crescent_gap": 0.4637,
+    "water_spot": 0.355,
+    "oil_spot": 0.1704,
+    "silk_spot": 0.2645,
+    "inclusion": 0.0433,
+    "rolled_pit": 0.0,
+    "crease": 0.0,
+    "waist_folding": 0.215
+   }
+  },
+  "jp10": {
+   "map50": 0.4621,
+   "map50_95": 0.2299,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.4133,
+    "crescent_gap": 0.9359,
+    "water_spot": 0.5513,
+    "oil_spot": 0.4571,
+    "silk_spot": 0.4654,
+    "inclusion": 0.2319,
+    "rolled_pit": 0.0,
+    "crease": 0.075,
+    "waist_folding": 0.5661
+   }
+  },
+  "jp20": {
+   "map50": 0.5369,
+   "map50_95": 0.2667,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.5653,
+    "crescent_gap": 0.9487,
+    "water_spot": 0.738,
+    "oil_spot": 0.415,
+    "silk_spot": 0.5532,
+    "inclusion": 0.2732,
+    "rolled_pit": 0.0,
+    "crease": 0.1763,
+    "waist_folding": 0.7742
+   }
+  },
+  "jp30": {
+   "map50": 0.5661,
+   "map50_95": 0.2788,
+   "per_class_ap50": {
+    "punching": 0.925,
+    "welding_line": 0.6094,
+    "crescent_gap": 0.9519,
+    "water_spot": 0.7448,
+    "oil_spot": 0.4791,
+    "silk_spot": 0.6006,
+    "inclusion": 0.3702,
+    "rolled_pit": 0.0,
+    "crease": 0.195,
+    "waist_folding": 0.785
+   }
+  },
+  "jp50": {
+   "map50": 0.5763,
+   "map50_95": 0.2811,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.6243,
+    "crescent_gap": 0.9483,
+    "water_spot": 0.7594,
+    "oil_spot": 0.4746,
+    "silk_spot": 0.5545,
+    "inclusion": 0.3543,
+    "rolled_pit": 0.0,
+    "crease": 0.2433,
+    "waist_folding": 0.8496
+   }
+  },
+  "jp70": {
+   "map50": 0.5788,
+   "map50_95": 0.2895,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.5836,
+    "crescent_gap": 0.9537,
+    "water_spot": 0.758,
+    "oil_spot": 0.5069,
+    "silk_spot": 0.5926,
+    "inclusion": 0.3481,
+    "rolled_pit": 0.0,
+    "crease": 0.2597,
+    "waist_folding": 0.8302
+   }
+  },
+  "nz16": {
+   "map50": 0.4136,
+   "map50_95": 0.2024,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.6501,
+    "crescent_gap": 0.9422,
+    "water_spot": 0.455,
+    "oil_spot": 0.3508,
+    "silk_spot": 0.1269,
+    "inclusion": 0.1638,
+    "rolled_pit": 0.0,
+    "crease": 0.2771,
+    "waist_folding": 0.215
+   }
+  },
+  "nz32": {
+   "map50": 0.2112,
+   "map50_95": 0.107,
+   "per_class_ap50": {
+    "punching": 0.615,
+    "welding_line": 0.177,
+    "crescent_gap": 0.8064,
+    "water_spot": 0.125,
+    "oil_spot": 0.065,
+    "silk_spot": 0.015,
+    "inclusion": 0.119,
+    "rolled_pit": 0.0,
+    "crease": 0.1893,
+    "waist_folding": 0.0
+   }
+  },
+  "nz4": {
+   "map50": 0.5921,
+   "map50_95": 0.2889,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.6114,
+    "crescent_gap": 0.9547,
+    "water_spot": 0.7846,
+    "oil_spot": 0.5551,
+    "silk_spot": 0.6086,
+    "inclusion": 0.3246,
+    "rolled_pit": 0.0,
+    "crease": 0.2828,
+    "waist_folding": 0.8442
+   }
+  },
+  "nz64": {
+   "map50": 0.0212,
+   "map50_95": 0.0107,
+   "per_class_ap50": {
+    "punching": 0.0,
+    "welding_line": 0.025,
+    "crescent_gap": 0.185,
+    "water_spot": 0.0,
+    "oil_spot": 0.0,
+    "silk_spot": 0.0018,
+    "inclusion": 0.0,
+    "rolled_pit": 0.0,
+    "crease": 0.0,
+    "waist_folding": 0.0
+   }
+  },
+  "nz8": {
+   "map50": 0.568,
+   "map50_95": 0.2667,
+   "per_class_ap50": {
+    "punching": 0.955,
+    "welding_line": 0.7163,
+    "crescent_gap": 0.9578,
+    "water_spot": 0.737,
+    "oil_spot": 0.5244,
+    "silk_spot": 0.47,
+    "inclusion": 0.1964,
+    "rolled_pit": 0.0,
+    "crease": 0.278,
+    "waist_folding": 0.845
+   }
+  }
+ },
+ "n_img": 230
+}
