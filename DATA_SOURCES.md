@@ -42,3 +42,32 @@ attribution to both entries above.
 
 Author-collected coin images appear in earlier work on a different dataset and are not part of
 this manuscript; they are not included here.
+
+## 5. Where the result tables come from
+
+Each folder in `results/` is one experiment from the same study; the arm/seed naming is carried
+through unchanged so a number in the paper can be traced to its file.
+
+| folder | what it holds | trained on | used for |
+|---|---|---|---|
+| `e37/` | battery summaries for the baseline (`e15_*`) and the contrast-matched arm (`e17_lowc_*`), 3 seeds | GC10 real 1832 vs real+matched 3664 | Tables 3–5, Fig. 3 |
+| `e41/` | the comparison arms of the same battery: `e27_qty`, `e27_amp`, `e27_paste`, `e32_glob`, `e32_rbhard`, `e32_hsv5`, `e32_cp8` | same budget, different copy content | Table 3 / Fig. 3, the ordering in Section 8 |
+| `e45/` | composition arms `e45_h1`, `e45_h2`, `e45_bl` at seeds 42/1/2, plus `h2`/`bl` at seeds 3/4 | 916 copies (half budget) | Table 4, Fig. 4, the five-seed sentence in Section 6 |
+| `e29/` | half-budget contrast arm `e29_lowc50` | 916 matched copies | the saturation percentage in Section 5 |
+| `e25/`, `e33/` | per-condition predictions; `e25` seeds 42/1/2, `e33` seeds 3–9 | baseline vs matched | Table 2 / Fig. 2 (10 seeds) |
+| `e30/` | clean-set results on the magnetic tile set (3 arms × 3 seeds) | 269 defective tiles, one or two copies | the transfer paragraph in Section 6 |
+| `e42/` | composite-chain batteries (real / lowc / glob / qty / paste) | as above | the "43–49% retained" sentence |
+| `e46/` | second-backbone batteries, YOLOv8s, real vs matched | GC10, same protocol | the "28 of 31 conditions" sentence |
+| `e56/pod_recipe.csv` | POD at fixed FP/image, 15 checkpoints × 6 conditions × 3 FP targets | re-scored from stored predictions | Table 5 / Fig. 5 |
+| `e43/e43_mtd_points.csv` | recall at fixed FP/image on the tile test split | same checkpoints | the magnetic-tile operating points in Section 7 |
+
+## 6. Calibration files, and two caveats
+
+- `calibration/e48_calibration.csv` is the long-format table behind the dose specification: one row
+  per (dataset, axis, dose, metric). It contains **GC10 and coin rows**; the coin rows belong to a
+  different study and are **not used** by this manuscript — filter on `dataset == "GC10"`.
+- The metrics in that file are `weber`, `grad`, `hf`, `img_mu`. PSNR and SSIM live in
+  `calibration/e48b_psnr_ssim.json` (also both datasets). `clean` has no row because there is no
+  degradation to measure; it is the reference.
+- The JPEG axis writes at its own quality, all other conditions at quality 95 — so a battery `clean`
+  number is a re-encoded image, not the original file. Only compare battery rows with battery rows.

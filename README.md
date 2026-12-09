@@ -5,9 +5,10 @@ Code, parameters and result tables for the manuscript
 > *Same Budget, Different Content: Degradation-Matched Copies as a Targeted Intervention for
 > Surface-Defect Detectors*
 
-Every number in the paper is computed from the JSON/CSV files in `results/`; every figure is
-regenerated from those files by `figures/make_figures.py`, and `figures/checks.py` re-runs the
-figure script and compares the data hashes to prove it.
+Every figure is regenerated from the files in `results/` by `figures/make_figures.py`, and
+`figures/checks.py` re-runs that script and compares the data hashes to prove it. `audit/audit_numbers.py`
+recomputes the quantitative claims quoted in the text and compares them with what the manuscript says —
+81 checks, all passing; it exits non-zero on any mismatch.
 
 ## What is here
 
@@ -22,12 +23,22 @@ training/
   train_e45.py            one arm x one seed, as used for the composition arms
   eval_neg_fp3.py         false positives per image on the defect-free tile images
 calibration/
-  e48_calibration.csv     measured strength of every dose (PSNR/SSIM, box-level Weber, gradient energy)
+  e48_calibration.csv     per-dose box-level Weber / gradient / high-frequency stats (GC10, plus coin
+                          rows that are not used here; see DATA_SOURCES.md)
+  e48b_psnr_ssim.json     PSNR/SSIM of every dose (the other half of the dose specification)
 results/                  result tables the paper's numbers come from
-  e37/ e41/ e45/          battery summaries (mAP50, mAP50-95, per-class AP50 per condition)
-  e25/ e33/               dose-response per-condition predictions used for Table 2 / Fig. 2
+  e37/                    baseline and contrast-matched batteries on GC10 (Tables 3-5 region)
+  e41/                    the comparison arms: qty / amp / paste / glob / rbhard / hsv5 / cp8
+  e45/                    composition arms H1 / H2 / BL; H2 and BL also at seeds 3-4 (the n=5 check)
+  e29/                    half-budget contrast arm (the saturation point)
+  e25/ e33/               dose-response per-condition predictions, 10 seeds (Table 2 / Fig. 2)
+  e30/                    magnetic-tile clean-set results (the transfer paragraph of Section 6)
+  e42/                    composite-chain batteries (the retained-fraction claim)
+  e46/                    second-backbone batteries (YOLOv8s)
   e56/pod_recipe.csv      detection probability at fixed FP/image (Table 5 / Fig. 5)
   e43/e43_mtd_points.csv  magnetic-tile operating points
+audit/
+  audit_numbers.py        recomputes 81 claimed numbers and diffs them against the manuscript
 splits/                   GC10 train/val/test file lists (the split used in the paper)
 figures/
   make_figures.py         Fig. 1-5 at SPIE sizes, 600 dpi TIFF + vector PDF
@@ -44,6 +55,9 @@ pip install -r requirements.txt
 # figures + internal gates (writes figures_out/, figures_preview/, checks_out/)
 python figures/make_figures.py
 python figures/checks.py            # exits non-zero if any gate fails
+
+# every quantitative claim in the text, recomputed from results/
+python audit/audit_numbers.py       # exits non-zero if any claim does not match
 
 # the battery itself (needs the images; see DATA_SOURCES.md)
 python battery/gen_battery.py --help

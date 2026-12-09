@@ -1,0 +1,15 @@
+{
+ "dataset": "MTD (Magnetic Tile Defect, abin24 GitHub)",
+ "arm": "x1",
+ "seed": 42,
+ "name": "mtd_x1_s42",
+ "imgsz": 1280,
+ "n_train": 1204,
+ "n_test": 201,
+ "map50": 0.901829,
+ "map50_95": 0.623333,
+ "ap50_per_class": {
+  "defect": 0.9018
+ },
+ "ts": "2026-12-03T19:07:09Z"
+}
